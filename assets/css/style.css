@@ -224,3 +224,5 @@ h3 { font-family: var(--display); font-weight: 600; font-size: 20px; line-height
 .card-links { display: flex; gap: 18px; flex-wrap: wrap; }
 .resume-alt { margin: 18px 0 0; color: var(--muted); font-size: 15px; }
 .resume-alt a { color: var(--text); text-underline-offset: 3px; }
+a.email { color: var(--text); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 60%, transparent); text-underline-offset: 4px; }
+a.email:hover { color: var(--accent); }
