@@ -220,3 +220,7 @@ h3 { font-family: var(--display); font-weight: 600; font-size: 20px; line-height
 .more-work { margin: 28px 0 0; color: var(--muted); font-size: 15px; }
 .more-work a { color: var(--text); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 60%, transparent); text-underline-offset: 3px; }
 .more-work a:hover { color: var(--accent); }
+
+.card-links { display: flex; gap: 18px; flex-wrap: wrap; }
+.resume-alt { margin: 18px 0 0; color: var(--muted); font-size: 15px; }
+.resume-alt a { color: var(--text); text-underline-offset: 3px; }
