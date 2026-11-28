@@ -40,13 +40,13 @@
     <section class="hero">
       <canvas id="track" aria-hidden="true"></canvas>
       <div class="wrap hero-inner">
-        <p class="eyebrow"><span class="dot"></span> Open to Software Engineering, Data Science &amp; ML roles · 2027</p>
+        <p class="eyebrow"><span class="dot"></span> Open to ML, Data Science &amp; Software Engineering roles · 2027</p>
         <h1>Ansh Raj<span class="caret">_</span></h1>
-        <p class="lead">I build <em>software</em> and work with <em>data</em>: tested web apps in React and TypeScript, and analysis and machine learning models in Python and SQL. My favourite projects mix both.</p>
+        <p class="lead">I build <em>end-to-end machine learning systems</em>: from raw data and models in Python to pipelines that retrain and monitor themselves, and apps people can actually use. My favourite projects solve real Indian problems, like air pollution and crop disease.</p>
         <p class="meta mono">ML Engineer @ Drublet Innovation &nbsp;·&nbsp; CS &amp; Data Analytics, IIT Patna ’27</p>
         <div class="cta">
           <a class="btn" href="#projects">See my work</a>
-          <a class="btn btn-ghost" href="assets/Ansh_Raj_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+          <a class="btn btn-ghost" href="assets/Ansh_Raj_Resume_ML_Systems.pdf" target="_blank" rel="noopener">Download resume</a>
         </div>
         <ul class="socials" aria-label="Profiles">
           <li><a href="https://github.com/anshraj6200" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a></li>
@@ -125,7 +125,21 @@
         <h2>Selected work</h2>
         <div class="projects">
           <article class="card card-feature reveal">
-            <div class="card-top"><span class="badge">Featured · Live app · Software + ML</span></div>
+            <div class="card-top"><span class="badge">Featured · Live ML system · MLOps</span></div>
+            <h3>Saans Live: self-updating air quality forecasts</h3>
+            <p>A production-style ML pipeline that forecasts tomorrow’s air quality for 30 Indian cities and runs itself every day on GitHub Actions. It pulls fresh pollution and weather data, validates it, trains a LightGBM model with prediction intervals, and only promotes a new model if it beats the current one. Drift checks raise alerts as GitHub issues. On held-out data it is 20% more accurate than a “same as today” baseline.</p>
+            <ul class="tags"><li>Python</li><li>LightGBM</li><li>Model registry</li><li>Drift monitoring</li><li>GitHub Actions</li></ul>
+            <div class="card-links"><a class="card-link" href="https://anshraj6200.github.io/saans-live/" target="_blank" rel="noopener">Live demo →</a><a class="card-link" href="https://github.com/anshraj6200/saans-live" target="_blank" rel="noopener">Code →</a></div>
+          </article>
+          <article class="card card-feature reveal">
+            <div class="card-top"><span class="badge">Featured · Live app · Computer vision</span></div>
+            <h3>Kheti Doctor: crop disease detector for farmers</h3>
+            <p>Take a photo of a leaf and get the likely disease, a heatmap of where the model looked, and treatment advice in Hindi and English. Covers 38 diseases across 14 crops and runs fully in the browser (3.3 MB model). Lab-trained models fail on real field photos, so I added field data and raised field accuracy from 30% to 50% (73% top-3). When it is confident it is right 83% of the time, and otherwise it says “not sure”.</p>
+            <ul class="tags"><li>TensorFlow</li><li>Transfer learning</li><li>TensorFlow.js</li><li>TypeScript</li></ul>
+            <div class="card-links"><a class="card-link" href="https://anshraj6200.github.io/kheti-doctor/" target="_blank" rel="noopener">Live demo →</a><a class="card-link" href="https://github.com/anshraj6200/kheti-doctor" target="_blank" rel="noopener">Code →</a></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-top"><span class="badge">Live app · Software + ML</span></div>
             <h3>ScamShield: scam message detector</h3>
             <p>Paste an SMS or WhatsApp message and see if it is a scam, and why. A TF-IDF + logistic regression model trained in Python runs in the browser through TypeScript, highlights the words behind the score, and pairs with 10 red-flag rules for Indian scams (fake KYC, UPI refunds, task jobs).</p>
             <ul class="tags"><li>React</li><li>TypeScript</li><li>scikit-learn</li><li>CI/CD</li></ul>
@@ -137,6 +151,13 @@
             <p>Paste a job post and your resume, or upload a PDF, to get a match score, missing skills and keywords, and a fix-list. Skill-taxonomy matching plus TF-IDF cosine similarity, all in the browser so your resume never leaves your device.</p>
             <ul class="tags"><li>React</li><li>TypeScript</li><li>pdf.js</li><li>TF-IDF</li></ul>
             <div class="card-links"><a class="card-link" href="https://anshraj6200.github.io/resumefit/" target="_blank" rel="noopener">Live demo →</a><a class="card-link" href="https://github.com/anshraj6200/resumefit" target="_blank" rel="noopener">Code →</a></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-top"><span class="badge">Live dashboard · Data science</span></div>
+            <h3>Saans: India air quality analysis</h3>
+            <p>End-to-end data science on 299,940 official daily AQI readings (277 cities, 2015–2023). Found air is 33% worse the day after Diwali, estimated the 2020 lockdown cut AQI by 21% (difference-in-differences), grouped cities by pollution season with K-means, and built next-day forecasts with R² 0.79.</p>
+            <ul class="tags"><li>Python</li><li>Statistics</li><li>Causal inference</li><li>LSTM</li></ul>
+            <div class="card-links"><a class="card-link" href="https://anshraj6200.github.io/saans/" target="_blank" rel="noopener">Live demo →</a><a class="card-link" href="https://github.com/anshraj6200/saans" target="_blank" rel="noopener">Code →</a></div>
           </article>
           <article class="card reveal">
             <div class="card-top"><span class="badge badge-alt">Data analytics · Power BI</span></div>
@@ -213,8 +234,9 @@
         <div class="skills">
           <div class="skill-group reveal"><h3>Data analysis</h3><p>Python · SQL · Pandas · NumPy · Data cleaning · Exploratory data analysis · Statistics</p></div>
           <div class="skill-group reveal"><h3>Visualisation &amp; BI</h3><p>Power BI · DAX · Matplotlib · Seaborn · Plotly · Dashboards</p></div>
-          <div class="skill-group reveal"><h3>Machine learning</h3><p>Scikit-learn · Regression · Classification · Decision trees · Random forest · Boosting · Feature engineering · Model evaluation · Time-series forecasting</p></div>
-          <div class="skill-group reveal"><h3>Software &amp; AI</h3><p>TypeScript · React · Vite · Vitest · GitHub Actions (CI/CD) · REST APIs · Git · PyTorch · Reinforcement learning</p></div>
+          <div class="skill-group reveal"><h3>Machine learning</h3><p>Scikit-learn · LightGBM · TensorFlow / Keras · PyTorch · Transfer learning · Computer vision · NLP · Time-series forecasting · Model calibration</p></div>
+          <div class="skill-group reveal"><h3>MLOps</h3><p>Model registry · Champion/challenger gating · Drift monitoring · Data validation · Scheduled pipelines · GitHub Actions (CI/CD) · pytest</p></div>
+          <div class="skill-group reveal"><h3>Software</h3><p>TypeScript · React · TensorFlow.js · Vite · Vitest · REST APIs · Git · Linux</p></div>
         </div>
       </div>
     </section>
@@ -236,13 +258,13 @@
       <div class="wrap reveal">
         <p class="kicker mono">07 / contact</p>
         <h2>Let’s build something useful.</h2>
-        <p class="lead">I’m looking for software engineering, data science and machine learning internships and 2027 roles. The fastest way to reach me is email.</p>
+        <p class="lead">I’m looking for machine learning, data science and software engineering internships and 2027 roles. The fastest way to reach me is email.</p>
         <div class="contact-row">
           <a class="email mono" id="email" href="mailto:anshraj432k@gmail.com">anshraj432k@gmail.com</a>
           <button class="btn btn-ghost btn-sm" id="copy-email" type="button">Copy email</button>
           <a class="btn btn-sm" href="mailto:anshraj432k@gmail.com">Send email</a>
         </div>
-        <p class="resume-alt">Resumes: <a href="assets/Ansh_Raj_Resume.pdf" target="_blank" rel="noopener">General (software + data)</a> · <a href="assets/Ansh_Raj_Resume_SWE.pdf" target="_blank" rel="noopener">Software engineer</a> · <a href="assets/Ansh_Raj_Resume_DS.pdf" target="_blank" rel="noopener">Data science / ML</a></p>
+        <p class="resume-alt">Resumes: <a href="assets/Ansh_Raj_Resume_ML_Systems.pdf" target="_blank" rel="noopener">ML systems (latest)</a> · <a href="assets/Ansh_Raj_Resume.pdf" target="_blank" rel="noopener">General (software + data)</a> · <a href="assets/Ansh_Raj_Resume_SWE.pdf" target="_blank" rel="noopener">Software engineer</a> · <a href="assets/Ansh_Raj_Resume_DS.pdf" target="_blank" rel="noopener">Data science / ML</a></p>
       </div>
     </section>
   </main>
